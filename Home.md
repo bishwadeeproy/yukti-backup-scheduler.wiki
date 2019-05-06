@@ -1,5 +1,8 @@
 # Welcome to the yukti-backup-scheduler wiki!
+
 ### Technology Stack:
+
+***
 
 * Spring boot 2
 * Quartz Scheduler
@@ -10,31 +13,32 @@
 
 ### UI Backup Scheduler Fields
 
+***
+
+
 ### Schedule backup:
 
 **Hourly Policy**
 
-Every 1h - 23h drop-down
-***
-
-Starting date picker
-At 1 - 12 spinner 0 - 59 spinner AM- PM spinner
+* Every 1h - 23h drop-down
+* Starting date picker
+* At 1 - 12 spinner 0 - 59 spinner AM- PM spinner
 
 **Daily **
-Every 1 - 365 days input 
-Starting date picker
-At 1 - 12 spinner 0 - 59 spinner AM- PM spinner
+* Every 1 - 365 days input 
+* Starting date picker
+* At 1 - 12 spinner 0 - 59 spinner AM- PM spinner
 
 
 **Weekly**
-Every Mon - sun drop-down with check box
-Starting date picker
-At 1 - 12 spinner 0 - 59 spinner AM- PM spinner
+* Every Mon-Sun drop-down with checkbox
+* Starting date picker
+* At 1 - 12 spinner 0 - 59 spinner AM- PM spinner
 
 **Monthly **
-Days 1-31 (multiple values with comma separated) input box
-Every Jan - Dec drop down with check-boxes selected all
-Starting date picker
-At 1 - 12 spinner 0 - 59 spinner AM- PM spinner
+* Days 1-31 (multiple values with comma separated) input box
+* Every Jan - Dec drop down with check-boxes selected all
+* Starting date picker
+* At 1 - 12 spinner 0 - 59 spinner AM- PM spinner
 
 **On Demand**
