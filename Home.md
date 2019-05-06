@@ -24,7 +24,7 @@
 * Starting date picker
 * At 1 - 12 spinner 0 - 59 spinner AM- PM spinner
 
-**Daily **
+**Daily**
 * Every 1 - 365 days input 
 * Starting date picker
 * At 1 - 12 spinner 0 - 59 spinner AM- PM spinner
@@ -35,10 +35,22 @@
 * Starting date picker
 * At 1 - 12 spinner 0 - 59 spinner AM- PM spinner
 
-**Monthly **
+**Monthly**
 * Days 1-31 (multiple values with comma separated) input box
 * Every Jan - Dec drop down with check-boxes selected all
 * Starting date picker
 * At 1 - 12 spinner 0 - 59 spinner AM- PM spinner
 
 **On Demand**
+
+### Python Rest API
+
+***
+
+
+* GET a list of backup jobs
+* GET policies list
+* POST Trigger backup
+* GET App con-fig list
+* POST Create cron job for backup job
+* PUT Update backup history 
