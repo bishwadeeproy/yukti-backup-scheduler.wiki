@@ -1,7 +1,6 @@
 # Welcome to the yukti-backup-scheduler wiki!
 
-### Technology Stack:
-
+### Technology Stack
 ***
 
 * Spring boot 2
@@ -12,11 +11,9 @@
 
 
 ### UI Backup Scheduler Fields
-
 ***
 
-
-### Schedule backup:
+### Schedule backup
 
 **Hourly Policy**
 
@@ -44,13 +41,16 @@
 **On Demand**
 
 ### Python Rest API
-
 ***
-
 
 * GET a list of backup jobs
 * GET policies list
 * POST Trigger backup
-* GET App con-fig list
-* POST Create cron job for backup job
+* GET App config list
+* POST Create a cron job for a backup job
 * PUT Update backup history 
+
+
+### Backup Scheduler Microservices
+***
+
